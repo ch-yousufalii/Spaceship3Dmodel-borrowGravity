@@ -2,7 +2,15 @@
 
 A collection of 3D spaceship and space-station assets: one exterior ship and six interior sets (hallways, control room, mechanical/pipe room, crew quarters, hangar).
 
-> **About the images:** the repo has no rendered screenshots yet. The previews below are the **base color texture maps** for each model, so they show the materials, not the finished scene. To see the real model, open the source file in Blender (or any tool that reads FBX).
+> **About the images:** the **Preview render** images are Blender renders of the models, stored in [`previews/`](./previews). The smaller images under them are the **base color texture maps**, so they show the materials, not the scene. Models without a render can be viewed by opening the source file in Blender (or any tool that reads FBX).
+
+## Previews
+
+| [SpaceShip](./SpaceShip) | [Interior-001](./Interior-001) |
+|---|---|
+| [<img src="./previews/SpaceShip.png" width="400">](./SpaceShip) | [<img src="./previews/Interior-001.png" width="400">](./Interior-001) |
+| [**Interior-004**](./Interior-004) | [**Interior-005**](./Interior-005) |
+| [<img src="./previews/Interior-004.png" width="400">](./Interior-004) | [<img src="./previews/Interior-005.png" width="400">](./Interior-005) |
 
 ## Folder overview
 
@@ -15,12 +23,17 @@ A collection of 3D spaceship and space-station assets: one exterior ship and six
 | [Interior-004](./Interior-004) | Interior with control room (no textures) | [`source/SpaceShip.zip`](./Interior-004/source/SpaceShip.zip) | `.blend` (zipped) | No |
 | [Interior-005](./Interior-005) | Mechanical room with pipes | [`source/Space Ship - Mechanical Room 01.fbx`](./Interior-005/source/Space%20Ship%20-%20Mechanical%20Room%2001.fbx) | `.fbx` | Yes |
 | [interior-006](./interior-006) | Sci-fi hangar interior | [`source/star wars hangar.rar`](./interior-006/source/star%20wars%20hangar.rar) | `.rar` archive | Inside the archive |
+| [Interior-007](./Interior-007) | Short low-poly hallway | [`source/statek.fbx`](./Interior-007/source/statek.fbx) | `.fbx` | Displacement map only |
 
 ---
 
 ## SpaceShip
 
 The exterior of the spaceship.
+
+**Preview render:** [`previews/SpaceShip.png`](./previews/SpaceShip.png)
+
+[<img src="./previews/SpaceShip.png" width="700">](./previews/SpaceShip.png)
 
 - **Source:** [`SpaceShip/source/SpaceShip.zip`](./SpaceShip/source/SpaceShip.zip) contains `SpaceShip.blend`, `SpaceShip.fbx`, `StarShip2.obj` + `StarShip2.mtl`, and `Texture.zip`
 - **Textures:** [`SpaceShip/textures`](./SpaceShip/textures): Base color, Metallic, Roughness, Normal (DirectX), Emissive, Mixed AO
@@ -36,6 +49,10 @@ The exterior of the spaceship.
 ## Interior-001: Space Station Scene
 
 A space station interior with rooms, railings, columns, an outside shell and an "InfoBot / Panic Bot" prop.
+
+**Preview render:** [`previews/Interior-001.png`](./previews/Interior-001.png)
+
+[<img src="./previews/Interior-001.png" width="700">](./previews/Interior-001.png)
 
 - **Source:** [`Interior-001/Space Station Scene.blend`](./Interior-001/Space%20Station%20Scene.blend)
 - **Textures:** in the same folder: `color`, `metalness`, `rough`, `nmap` (normal) for each material: `Room_1_Done`, `out_side`, `Railings`, `column`, `t1`, `texture_3`, `InfoBot_Panic_Bot`
@@ -79,9 +96,12 @@ Full hallway set with crew quarters: beds, pillows, bed supports, door pads, foo
 
 Spaceship interior that includes a control room. Modelled only, no textures.
 
+**Preview render:** [`previews/Interior-004.png`](./previews/Interior-004.png)
+
+[<img src="./previews/Interior-004.png" width="700">](./previews/Interior-004.png)
+
 - **Source:** [`Interior-004/source/SpaceShip.zip`](./Interior-004/source/SpaceShip.zip) contains `SpaceShip.blend` (~160 MB unzipped)
 - **Textures:** none
-- **Preview:** no images available
 
 **To use it:** unzip, open `SpaceShip.blend` in Blender, and add materials.
 
@@ -90,6 +110,10 @@ Spaceship interior that includes a control room. Modelled only, no textures.
 ## Interior-005: Mechanical Room (pipes)
 
 A mechanical room full of pipes and machinery.
+
+**Preview render:** [`previews/Interior-005.png`](./previews/Interior-005.png)
+
+[<img src="./previews/Interior-005.png" width="700">](./previews/Interior-005.png)
 
 - **Source:** [`Interior-005/source/Space Ship - Mechanical Room 01.fbx`](./Interior-005/source/Space%20Ship%20-%20Mechanical%20Room%2001.fbx)
 - **Textures:** [`Interior-005/textures`](./Interior-005/textures): exported as `Image_N.png`. Files with `@channels=G` / `@channels=B` are single channels split from packed maps (usually roughness / metallic).
@@ -113,6 +137,18 @@ A sci-fi hangar interior.
 
 ---
 
+## Interior-007: Short Low-poly Hallway
+
+A short, low-poly hallway section.
+
+- **Source:** [`Interior-007/source/statek.fbx`](./Interior-007/source/statek.fbx)
+- **Textures:** [`Interior-007/textures/corrugated_iron_02_disp_4k.png`](./Interior-007/textures/corrugated_iron_02_disp_4k.png) (corrugated iron displacement map, 4K)
+- **Preview:** no images available
+
+**To use it:** import the FBX and use the displacement map on the corrugated metal surfaces.
+
+---
+
 ## Getting started
 
 ```bash
@@ -127,4 +163,4 @@ cd Spaceship3Dmodel-borrowGravity
 
 ## TODO
 
-- Add rendered preview screenshots for each model (e.g. `preview.png` in each folder) so this README can show the finished scenes.
+- Add preview renders for Interior-002, Interior-003, interior-006 and Interior-007 to [`previews/`](./previews).
